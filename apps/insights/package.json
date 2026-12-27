@@ -5,7 +5,7 @@
   "dependencies": {
     "@atproto/api": "^0.30.0",
     "@duckdb/node-api": "2.0.0-r.1",
-    "axios": "^1.15.0",
+    "axios": "^1.22.0",
     "better-sqlite3": "^13.0.3",
     "dotenv": "^16.4.7",
     "fs-extra": "^8.1.0",
